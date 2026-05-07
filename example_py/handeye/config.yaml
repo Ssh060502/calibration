@@ -1,0 +1,35 @@
+robot:
+  # Replace with your robot serial number.
+  serial_number: "Rizon4-123456"
+
+camera:
+  # OpenCV camera index.
+  device_id: 0
+  width: 1280
+  height: 720
+
+  # Intrinsics from camera calibration.
+  # K = [[fx, 0, cx], [0, fy, cy], [0, 0, 1]]
+  K:
+    - [900.0, 0.0, 640.0]
+    - [0.0, 900.0, 360.0]
+    - [0.0, 0.0, 1.0]
+
+  # Distortion coefficients: k1, k2, p1, p2, k3
+  dist: [0.0, 0.0, 0.0, 0.0, 0.0]
+
+board:
+  # chessboard inner corners: cols x rows
+  type: "chessboard"
+  cols: 9
+  rows: 6
+  square_size_m: 0.025
+
+session:
+  # Relative to this config file directory.
+  root_dir: "data"
+  name: "session_001"
+
+collection:
+  # Target sample count for first calibration.
+  target_count: 25
